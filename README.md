@@ -221,6 +221,10 @@ Części, które wydrukowałem do montażu w rekuperatorze (katalog [`stl/`](stl
 
 Widać je na zdjęciu skrzynki wyżej. Zanim wydrukujesz, sprawdź wymiary swojej obudowy sterownika.
 
+## Wsparcie
+
+Przydał Ci się ten projekt? Możesz [postawić mi kawę ☕](https://buymeacoffee.com/kamilmrowka89).
+
 ## Licencja
 
 MIT. Korzystaj, przerabiaj, a jak coś poprawisz, wrzuć PR 🙂
